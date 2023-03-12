@@ -62,4 +62,9 @@
 |Naziv dokumenta|
 | | |
 |3.1.|Dinamika realizacije sustava|Svi će zahtjevi biti zadovoljeni u inicijalnoj verziji rješenja, jer su podjednake važnosti|
-|4.|Nefunkcionalni zahtjevi|-----|
+|4.|Nefunkcionalni zahtjevi| |
+|4.1.|Izgled softvera|Softver bi trebao imati intuitivan i jednostavan korisnički sučelje koje će olakšati korištenje aplikacije bez potrebe za dodatnim obukama. Također bi trebao biti prilagođen potrebama različitih korisničkih skupina, primjerice studentima i nastavnicima.
+|4.2.|Upotrebljivost softvera|Softver bi trebao imati mogućnost generiranja izvještaja koji će prikazivati rezultate praćenja i evaluacije kako bi se olakšalo praćenje napretka studenata i priprema izvještaja za roditelje i druge zainteresirane strane. Softver bi trebao imati opciju za unos velikog broja podataka o studentima u kratkom vremenskom razdoblju kako bi se uštedilo vrijeme i olakšao proces praćenja napretka. Softver bi trebao imati mehanizme za osiguranje točnosti i pouzdanosti podataka, kako bi se osigurala preciznost i pouzdanost evaluacija i izvještaja.
+|4.3.|Performanse softvera|Softver bi trebao imati sposobnost brze i efikasne obrade velikih količina podataka kako bi se osigurala brza izrada izvještaja i evaluacija.
+|4.4|Izvođenje softvera i okruženje|Softver bi trebao biti sposoban prilagoditi se promjenama u modelu praćenja kako bi se mogao koristiti za različite studijske programe i različite potrebe fakulteta.
+|4.5|Softver bi trebao imati sustav za autentifikaciju korisnika kako bi se spriječio neovlašteni pristup podacima. Također bi trebao imati sigurnosne mehanizme koji će štititi podatke od gubitka, krađe ili neovlaštenog pristupa.

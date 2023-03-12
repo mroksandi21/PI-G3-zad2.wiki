@@ -47,3 +47,16 @@
 |Prioritet|5
 |Naziv dokumenta|
 | | |
+|Identifikator|FZ7
+|Opis zahtjeva|Sustav će omogućiti definiranje novog modela praćenja
+|Obrazloženje|Sustav će omogućiti nastavnicima definiranje novog modela praćenja
+|Kriterij provjere|Novi model praćenja je definiran i prikazan u sustavu
+|Prioritet|4
+|Naziv dokumenta|
+| | |
+|Identifikator|FZ8
+|Opis zahtjeva|Sustav će omogućiti evidenciju zabrane potpisa
+|Obrazloženje|Sustav će omogućiti evidenciju zabrane potpisa prije otvaranja roka za kontinuirano praćenje
+|Kriterij provjere|Evidentirana je zabrana potpisa u sustavu
+|Prioritet|3
+|Naziv dokumenta|

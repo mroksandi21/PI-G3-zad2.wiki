@@ -60,3 +60,6 @@
 |Kriterij provjere|Evidentirana je zabrana potpisa u sustavu
 |Prioritet|3
 |Naziv dokumenta|
+| | |
+|3.1.|Dinamika realizacije sustava|Svi će zahtjevi biti zadovoljeni u inicijalnoj verziji rješenja, jer su podjednake važnosti|
+|4.|Nefunkcionalni zahtjevi|-----|

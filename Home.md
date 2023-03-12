@@ -12,8 +12,25 @@
 |Prioritet|5
 |Naziv dokumenta|
 | | |
-|FZ2|Sustav će omogućiti unos bodova za definirane elemente praćenja|Omogućava nastavnicima unos bodova za svaki element praćenja za svakog studenta|Bodovi su uneseni u sustav za svakog studenta i svaki element praćenja|5|
-|FZ3|Sustav će omogućiti definiranje elemenata praćenja i uvjeta za studente|Omogućava nastavnicima definiranje elemenata praćenja i uvjeta koje studenti moraju ostvariti|Novi elementi praćenja i uvjeti su definirani i prikazani u sustavu|4|
-|FZ4|Sustav će omogućiti definiranje bodovne skale|Omogućava nastavnicima definiranje bodovne skale|Bodovna skala je definirana i prikazana u sustavu|4|
+|Identifikator|FZ2
+|Opis zahtjeva|Sustav će omogućiti unos bodova za definirane elemente praćenja
+|Obrazloženje|Omogućava nastavnicima unos bodova za svaki element praćenja za svakog studenta
+|Kriterij provjere|Bodovi su uneseni u sustav za svakog studenta i svaki element praćenja
+|Prioritet|5
+|Naziv dokumenta|
+| | |
+|Identifikator|FZ3
+|Opis zahtjeva|Sustav će omogućiti definiranje elemenata praćenja i uvjeta za studente
+|Obrazloženje|Omogućava nastavnicima definiranje elemenata praćenja i uvjeta koje studenti moraju ostvariti
+|Kriterij provjere|Novi elementi praćenja i uvjeti su definirani i prikazani u sustavu
+|Prioritet|4
+|Naziv dokumenta|
+| | |
+|Identifikator|FZ4
+|Opis zahtjeva|Sustav će omogućiti definiranje bodovne skale
+|Obrazloženje|Omogućava nastavnicima definiranje bodovne skale
+|Kriterij provjere|Bodovna skala je definirana i prikazana u sustavu
+|Prioritet|4
+|Naziv dokumenta|
 
 

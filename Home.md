@@ -10,7 +10,7 @@
 |Kriterij provjere|Unesen je barem jedan student u sustav
 |Prioritet|5
 |Naziv dokumenta|
-|--|--|
+|||
 |FZ2|Sustav će omogućiti unos bodova za definirane elemente praćenja|Omogućava nastavnicima unos bodova za svaki element praćenja za svakog studenta|Bodovi su uneseni u sustav za svakog studenta i svaki element praćenja|5|
 |FZ3|Sustav će omogućiti definiranje elemenata praćenja i uvjeta za studente|Omogućava nastavnicima definiranje elemenata praćenja i uvjeta koje studenti moraju ostvariti|Novi elementi praćenja i uvjeti su definirani i prikazani u sustavu|4|
 |FZ4|Sustav će omogućiti definiranje bodovne skale|Omogućava nastavnicima definiranje bodovne skale|Bodovna skala je definirana i prikazana u sustavu|4|

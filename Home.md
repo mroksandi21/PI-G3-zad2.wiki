@@ -32,5 +32,18 @@
 |Kriterij provjere|Bodovna skala je definirana i prikazana u sustavu
 |Prioritet|4
 |Naziv dokumenta|
-
-
+| | |
+|Identifikator|FZ5
+|Opis zahtjeva|Sustav će omogućiti generiranje prijedloga ocjene za studenta
+|Obrazloženje|Na temelju ostvarenih bodova i definirane bodovne skale, sustav će generirati prijedlog ocjene za studenta
+|Kriterij provjere|Generiran je prijedlog ocjene za svakog studenta
+|Prioritet|5
+|Naziv dokumenta|
+| | |
+|Identifikator|FZ6
+|Opis zahtjeva|Sustav će omogućiti ograničavanje pristupa evidenciji
+|Obrazloženje|Sustav će ograničiti pristup evidenciji tako da samo nastavnici mogu pristupiti
+|Kriterij provjere|Pristup evidenciji je omogućen samo nastavnicima
+|Prioritet|5
+|Naziv dokumenta|
+| | |
